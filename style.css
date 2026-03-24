@@ -1,0 +1,33 @@
+*{
+    color: azure;
+}
+
+body{
+    font-family: arial, sans-serif;
+    background: #272727;
+}
+
+main{
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+label, button, textarea, select, input{
+    display: block;
+    width: 100%;
+    padding: 10px;
+}
+
+button, textarea, select, input{
+    background-color: #37373f;
+}
+
+button{
+    margin-top: 15px;
+}
+
+#mensagem {
+    color:crimson;
+    margin-top: 10px;
+}
